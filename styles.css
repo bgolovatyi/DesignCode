@@ -1,0 +1,49 @@
+/*
+  Styles for card 2 in index.html.
+  A dot means "class": .card styles every element with class="card".
+  The comments show the matching Tailwind class from card 1.
+*/
+
+.card {
+  width: 320px; /* w-80 */
+  padding: 24px; /* p-6 */
+  background-color: white; /* bg-white */
+  border-radius: 16px; /* rounded-2xl */
+  box-shadow:
+    0 10px 15px -3px rgb(0 0 0 / 0.1),
+    0 4px 6px -4px rgb(0 0 0 / 0.1); /* shadow-lg */
+}
+
+.card-label {
+  font-size: 14px; /* text-sm (also sets line-height) */
+  line-height: 20px;
+  font-weight: 600; /* font-semibold */
+  color: #4f39f6; /* text-indigo-600 */
+}
+
+.card-title {
+  margin-top: 8px; /* mt-2 */
+  font-size: 20px; /* text-xl (also sets line-height) */
+  line-height: 28px;
+  font-weight: 700; /* font-bold */
+}
+
+.card-text {
+  margin-top: 8px; /* mt-2 */
+  color: #45556c; /* text-slate-600 */
+}
+
+.card-button {
+  display: inline-block; /* inline-block */
+  margin-top: 24px; /* mt-6 */
+  padding: 8px 16px; /* py-2 px-4 */
+  background-color: #4f39f6; /* bg-indigo-600 */
+  border-radius: 8px; /* rounded-lg */
+  font-weight: 500; /* font-medium */
+  color: white; /* text-white */
+}
+
+/* :hover applies only while the mouse is over the button. */
+.card-button:hover {
+  background-color: #432dd7; /* hover:bg-indigo-700 */
+}

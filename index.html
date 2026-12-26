@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<!-- The line above tells the browser this is a modern HTML page. Keep it first. -->
+<html lang="en">
+
+  <!-- HEAD: information about the page. Visitors don't see it on the page itself. -->
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Makes the page fit phone screens properly. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- The text on the browser tab. -->
+    <title>My first card</title>
+
+    <!-- Loads Tailwind from the internet. Good for learning; real sites install it instead. -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- Loads our own CSS file. Only card 2 uses it. -->
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <!-- BODY: everything visitors see. -->
+  <body class="min-h-screen bg-slate-100 px-6 py-12 text-slate-900">
+
+    <header class="mb-10 text-center">
+      <h1 class="text-3xl font-bold">One card, two ways</h1>
+      <p class="mt-2 text-slate-600">Same design, written in Tailwind and in plain CSS.</p>
+    </header>
+
+    <!-- "flex" puts the cards side by side. "flex-wrap" stacks them on small screens. -->
+    <main class="flex flex-wrap justify-center gap-8">
+
+      <!-- CARD 1: Tailwind. Each class name is one small style.
+           w-80        = 320px wide
+           rounded-2xl = rounded corners
+           bg-white    = white background
+           p-6         = 24px of space inside the card
+           shadow-lg   = large soft shadow -->
+      <article class="w-80 rounded-2xl bg-white p-6 shadow-lg">
+        <p class="text-sm font-semibold text-indigo-600">Tailwind CSS</p>
+        <h2 class="mt-2 text-xl font-bold">Hello, I'm a card</h2>
+        <p class="mt-2 text-slate-600">
+          A card groups related things in one box: a label, a title, some text and a link.
+        </p>
+        <!-- "hover:" styles apply only while the mouse is over the link. -->
+        <a
+          href="https://tailwindcss.com/docs"
+          class="mt-6 inline-block rounded-lg bg-indigo-600 px-4 py-2 font-medium text-white hover:bg-indigo-700"
+        >
+          Tailwind docs
+        </a>
+      </article>
+
+      <!-- CARD 2: plain CSS. We invent the class names and style them in styles.css. -->
+      <article class="card">
+        <p class="card-label">Plain CSS</p>
+        <h2 class="card-title">Hello, I'm a card</h2>
+        <p class="card-text">
+          A card groups related things in one box: a label, a title, some text and a link.
+        </p>
+        <a class="card-button" href="https://developer.mozilla.org/en-US/docs/Web/CSS">
+          CSS docs
+        </a>
+      </article>
+
+    </main>
+  </body>
+</html>
